@@ -1,20 +1,20 @@
 {
   "astra-pools": [
     "astra-pools_region_week",
-    "astra-pools_campaigns_daily_last_month",
     "astra-pools_campaigns_daily_this_month",
+    "astra-pools_gender_age_this_month",
+    "astra-pools_campaigns_week",
+    "astra-pools_campaigns_daily_last_month",
     "astra-pools_gender_age_last_month",
     "astra-pools_device_last_month",
     "astra-pools_query_category_last_month",
     "astra-pools_placement_type_last_month",
     "astra-pools_region_last_month",
     "astra-pools_campaigns_last_month",
-    "astra-pools_gender_age_this_month",
     "astra-pools_device_this_month",
     "astra-pools_query_category_this_month",
     "astra-pools_placement_type_this_month",
     "astra-pools_region_this_month",
-    "astra-pools_campaigns_week",
     "astra-pools_campaigns_this_month",
     "astra-pools_gender_age_week",
     "astra-pools_device_week",
@@ -53,14 +53,12 @@
     "evgeny-departament_roistat_campaigns_by_month"
   ],
   "test-construction": [
-    "test-construction_device_last_month",
+    "test-construction_query_category_last_month",
     "test-construction_campaigns_daily_last_month",
     "test-construction_campaigns_daily_this_month",
     "test-construction_gender_age_last_month",
-    "test-construction_query_category_last_month",
+    "test-construction_device_last_month",
     "test-construction_placement_type_last_month",
-    "test-construction_gender_age_week",
-    "test-construction_campaigns_week",
     "test-construction_region_last_month",
     "test-construction_campaigns_last_month",
     "test-construction_gender_age_this_month",
@@ -69,6 +67,8 @@
     "test-construction_placement_type_this_month",
     "test-construction_region_this_month",
     "test-construction_campaigns_this_month",
+    "test-construction_campaigns_week",
+    "test-construction_gender_age_week",
     "test-construction_device_week",
     "test-construction_query_category_week",
     "test-construction_placement_type_week",
@@ -81,9 +81,9 @@
     "astra-pools_gender_age_month"
   ],
   "tattoo-id": [
-    "tattoo-id_roistat_campaigns_this_month",
-    "tattoo-id_roistat_daily",
     "tattoo-id_roistat_campaigns_by_month",
+    "tattoo-id_roistat_daily",
+    "tattoo-id_roistat_campaigns_this_month",
     "tattoo-id_roistat_last_month",
     "tattoo-id_roistat_this_month",
     "tattoo-id_roistat_week"
@@ -145,9 +145,9 @@
     "astra-pools_gender_age_month"
   ],
   "trans-logistic": [
-    "trans-logistic_roistat_campaigns_this_month",
+    "trans-logistic_roistat_campaigns_by_month",
     "trans-logistic_roistat_daily",
-    "trans-logistic_roistat_campaigns_by_month"
+    "trans-logistic_roistat_campaigns_this_month"
   ],
   "livdom": [
     "livdom_roistat_campaigns_this_month",
